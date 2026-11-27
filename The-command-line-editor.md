@@ -20,7 +20,7 @@ Queries are a kind of command for selecting audiofiles. Examples:
 
 `play album=pulse` Search where album contains "pulse" (case insensitive).
 
-`play artist=⟨Pink Floyd⟩ album=⟨Meddle⟩,⟨More⟩,⟨The Wall⟩` Three albums have been selected using the autocompletion list.
+`play artist=⟨Pink Floyd⟩ album=⟨Meddle⟩,⟨More⟩,⟨The Wall⟩` Three albums have been choosen using the autocompletion list.
 
 ## Autocompletion
 
