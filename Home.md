@@ -26,7 +26,7 @@ This is the manager of the playlists created by the Editor.
 This is the link between the Player and mpv. 
 
 ### Equalizer
-Here the user can edit the equalization presets. There are 10 or 32 frequencies.
+Here the user can edit the equalization presets. There are 10 main frequencies inside a superset of 32.
 
 ## Other windows
 
