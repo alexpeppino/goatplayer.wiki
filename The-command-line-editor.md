@@ -1,5 +1,3 @@
-# The command line editor
-
 When entering a command, there are:
 * a command
 * some arguments with values
