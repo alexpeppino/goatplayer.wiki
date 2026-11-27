@@ -38,5 +38,8 @@ When the user types
 
 `play artist=` The list of all artists is printed. When the user chooses a value from the list, the name of the artist is printed between ⟨⟩ parenthesis. This means that it is an exact value.
 
+`play artist=b_` Autocompletion list is filtered by the pattern ("b").
+
 `play artist=⟨Jean-Michel Jarre⟩ album=` All the albums for that artist are printed in the autocompletion list.
 
+<img alt="Screenshot From 2026-11-27 05-35-18" src="https://github.com/user-attachments/assets/e2649422-be40-4b21-bd50-999cd096b349" />
