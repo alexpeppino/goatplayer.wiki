@@ -24,11 +24,17 @@ Queries are a kind of command for selecting audiofiles. Examples:
 
 ## Autocompletion
 
+(The undescore means the cursor.)
+
 When the user types
 
-`p` the first autocompletion list with all possible commands is printed.
+`p_` the first autocompletion list with all possible commands starting with "p" is printed. 
 
-`play al` Autocompletion list for all tag values (artist, album, genre, composer, year...) is printed; "album" is selected.
+`play _` Autocompletion list for all tag values (artist, album, genre, composer, year...) is printed.
+
+`play a_` Autocompletion list if filtered, only tag fields starting with "a" are printed.
+
+`play al_` Tag field "album" is selected in the autocompletion list.
 
 `play artist=` The list of all artists is printed. When the user chooses a value from the list, the name of the artist is printed between ⟨⟩ parenthesis. This means that it is an exact value.
 
