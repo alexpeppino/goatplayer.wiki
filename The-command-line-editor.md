@@ -20,6 +20,8 @@ Queries are a kind of command for selecting audiofiles. Examples:
 
 `play album=pulse` Search where album contains "pulse" (case insensitive).
 
+`play artist=⟨Pink Floyd⟩ album=⟨Meddle⟩,⟨More⟩,⟨The Wall⟩` Three albums have been selected using the autocompletion list.
+
 ## Autocompletion
 
 When the user types
@@ -30,5 +32,5 @@ When the user types
 
 `play artist=` The list of all artists is printed. When the user chooses a value from the list, the name of the artist is printed between ⟨⟩ parenthesis. This means that it is an exact value.
 
-`play artist=⟨Jean-Michel Jarre⟩ album=` All the albums for that artist are listed.
+`play artist=⟨Jean-Michel Jarre⟩ album=` All the albums for that artist are printed in the autocompletion list.
 
