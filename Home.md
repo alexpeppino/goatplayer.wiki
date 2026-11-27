@@ -1,28 +1,29 @@
-Welcome to the goatplayer wiki!
+These are the main modules:
 
-### Line reader
+### Line Reader
 
-### Command line parser
 
-### Music library scanner
+### Commandline Parser
 
-### Music browser
+### Musiclibrary Scanner
 
-### Player and editor
+### Browser
+
+### Player / editor
 
 ### Lists
 
 ### Equalizer
 
-### Media player
+### Mediaplayer
 
 ## Other windows
 
-### Most listened
+### Most Listened
 
 ### Properties
 
-### Contextual menu
+### Contextual Menu
 
 
 
