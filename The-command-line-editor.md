@@ -1,6 +1,8 @@
-When entering a command line, there are:
-* a command
-* some arguments with values
+When entering a command, there are:
+* a command, plus
+* some arguments, each with one or more values.
+
+## Queries
 
 Queries are a kind of command for selecting audiofiles. Examples:
 
