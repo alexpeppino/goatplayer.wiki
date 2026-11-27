@@ -4,7 +4,7 @@ When entering a command line, there are:
 
 Queries are a kind of command for selecting audiofiles. Examples:
 
-`play artist="the beatles"` Select all files where artist contains "the beatles" (case insensitive). Double quotes are necessary when there is a space inside the value (the beatles).
+`play artist="the beatles"` Select all files where artist contains "the beatles" (case insensitive). Double quotes are necessary when there is a space inside the value.
 
 `play artist=⟨Jean-Michel Jarre⟩ album=⟨Equinoxe⟩` Exact values for artist and album are given (using autocompletion).
 
