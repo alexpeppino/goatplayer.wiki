@@ -24,7 +24,7 @@ Queries are a kind of command for selecting audiofiles. Examples:
 
 ## Autocompletion
 
-(The undescore means the cursor.)
+(The underscore means the cursor.)
 
 When the user types
 
