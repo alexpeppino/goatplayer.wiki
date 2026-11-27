@@ -26,7 +26,7 @@ When the user types
 
 `p` the first autocompletion list with all possible commands is printed.
 
-`play al` Autocompletion list for all tag values (aritst, album...) is printed.
+`play al` Autocompletion list for all tag values (artist, album, genre, composer, year...) is printed.
 
 `play artist=` The list of all artists is printed. When the user chooses a value from the list, the name of the artist is printed between ⟨⟩ parenthesis. This means that it is an exact value.
 
