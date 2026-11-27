@@ -1,4 +1,4 @@
-When entering a command, there are:
+When entering a command line, there are:
 * a command
 * some arguments with values
 
