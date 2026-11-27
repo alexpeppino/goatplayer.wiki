@@ -16,6 +16,8 @@ Queries are a kind of command for selecting audiofiles. Examples:
 
 `play year=1955` Search all files where year is 1955.
 
+`play year=1960:1969` Search all files where year is between 1960 and 1969.
+
 `play artist=dav` Search where artist contains "dav".
 
 `play album=pulse` Search where album contains "pulse".
