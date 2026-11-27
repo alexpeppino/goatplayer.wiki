@@ -1,31 +1,36 @@
-Welcome to the goatplayer wiki!
+# The command line editor
 
-### cau
+When entering a command, there are:
+* a command
+* some arguments with values
 
-dkasjfhkj¨
+Queries are a kind of command for selecting audiofiles. Examples:
 
-[fasdjfks](www.google.com)
+`play artist="the beatles"` Select all files where artist contains "the beatles" (case insensitive).
 
-[fasdjfks](#aaa)
+`play artist=⟨Jean-Michel Jarre⟩ album=⟨Equinoxe⟩` Exact values for artist and album are given (using autocompletion).
 
-*ciaofaisdfa* asd fasd ads 
+`play composer=⟨Edvard Grieg⟩ album=⟨Piano Concerto no. 1⟩`
 
-- adfads
-- ads asd
-- asdfa s
+`play album=⟨Pulse (Disc 1)⟩` Exact value for the album (using autocompletion).
 
-> daf ds
-> dasf ads 
+`play year=1955` Search all files where year is 1955.
 
+`play artist=dav` Search where artist contains "dav".
 
-```go
-func (this *vScreen) GetActiveWindow() *vWindow {
-	return this.activeSection.activeLayer.activeWindow
-}
+`play album=pulse` Search where album contains "pulse".
 
-```
+## Autocompletion
 
-1. asd fasd 
-2. ad fd f
+(The underscore character in the examples below is the cursor)
 
-# aaa
+When the user types
+
+`p_` the first autocompletion list with all possible commands appears.
+
+`play al` Autocompletion for all tag values (aritst, album...) is printed.
+
+`play artist=` The list of all artist is printed. When the user chooses a value from the list, the name of the artist is printed between ⟨⟩ parenthesis. This means that it is an exact value.
+
+`play artist=⟨Jean-Michel Jarre⟩ album=` All the albums for that artist are listed.
+
