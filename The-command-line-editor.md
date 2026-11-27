@@ -22,11 +22,9 @@ Queries are a kind of command for selecting audiofiles. Examples:
 
 ## Autocompletion
 
-(The underscore character in the examples below is the cursor)
-
 When the user types
 
-`p_` the first autocompletion list with all possible commands appears.
+`p` the first autocompletion list with all possible commands appears.
 
 `play al` Autocompletion for all tag values (aritst, album...) is printed.
 
