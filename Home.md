@@ -20,7 +20,7 @@ A Browser receives a list of database indexes and prints the window.
 The Player is a browser which can also play the audiofiles and edit the playlists.
 
 ### Lists
-This is the manager of the playlists created by the Editor.
+This is the manager of the playlists created by the Editor. In a Goat playlist, each item has parameters such as: start and end positions, speed, relative volume. Those parameters are set using the Player/editor.
 
 ### Mediaplayer
 This is the link between the Player and mpv. 
