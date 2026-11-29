@@ -33,7 +33,7 @@ Here the user can edit the equalization presets. There are 10 main frequencies i
 ### Most Listened
 This is a window that prints a list of the most listened artists, titles, albums and composers.
 
-### Properties
+### [Properties](/alexpeppino/goatplayer/wiki/Properties)
 Prints all the properties for the selected audiofile.
 
 ### Contextual Menu
